@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fees - Student Management System</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/fees.css">
+</head>
+<body>
+  <nav id="menu"></nav>
+  <main>
+    <h1>Fees</h1>
+    <div class="card">
+      <form id="feeForm">
+        <label>Student <select id="pick"></select></label>
+        <label>Entry type <select id="type"><option value="billed">Fee charged</option><option value="paid">Payment received</option></select></label>
+        <label>Amount (KSh) <input id="amount" type="number" min="1" required></label>
+        <button>Record</button>
+      </form>
+    </div>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Student</th><th>Charged</th><th>Paid</th><th>Balance</th></tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+    </div>
+    <div class="steps" id="steps"></div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/fees.js"></script>
+</body>
+</html>

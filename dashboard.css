@@ -1,0 +1,6 @@
+.sub { color: #5b6475; font-size: 14px; margin: -8px 0 18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 2px; }
+.stat { text-align: center; margin-bottom: 0; }
+.stat b { display: block; font-size: 1.8rem; color: #1e3a8a; }
+.stat span { font-size: 14px; color: #5b6475; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }

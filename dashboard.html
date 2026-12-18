@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - Student Management System</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <nav id="menu"></nav>
+  <main>
+    <h1>Dashboard</h1>
+    <p class="sub" id="today"></p>
+    <section class="grid">
+      <div class="card stat"><b id="total">0</b><span>Students</span></div>
+      <div class="card stat"><b id="courseCount">0</b><span>Courses</span></div>
+      <div class="card stat"><b id="present">0</b><span>Present today</span></div>
+      <div class="card stat"><b id="owing">KSh 0</b><span>Fees owed</span></div>
+    </section>
+    <section class="card">
+      <h2>Quick actions</h2>
+      <div class="actions">
+        <a class="btn" href="add-student.html">Add student</a>
+        <a class="btn" href="attendance.html">Mark attendance</a>
+        <a class="btn" href="fees.html">Record fees</a>
+        <a class="btn" href="reports.html">View reports</a>
+      </div>
+    </section>
+    <div class="steps" id="steps"></div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

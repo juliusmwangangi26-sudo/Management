@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Courses - Student Management System</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/courses.css">
+</head>
+<body>
+  <nav id="menu"></nav>
+  <main>
+    <h1>Courses</h1>
+    <div class="card">
+      <form id="courseForm">
+        <label>Course name <input id="courseName" required></label>
+        <button>Add course</button>
+      </form>
+    </div>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Course</th><th>Action</th></tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+    </div>
+    <div class="steps" id="steps"></div>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, Arial, sans-serif; background: #f2f4f8; color: #1d2433; line-height: 1.5; }
+nav { background: #1e3a8a; padding: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+nav a { color: #fff; text-decoration: none; padding: 6px 10px; border-radius: 6px; font-size: 14px; }
+nav a:hover, nav a.active { background: #3b5fc4; }
+nav .brand { color: #fff; font-weight: 600; margin-right: 10px; }
+main { max-width: 900px; margin: 22px auto; padding: 0 16px; }
+h1 { font-size: 1.6rem; margin-bottom: 14px; }
+h2 { font-size: 1.05rem; margin-bottom: 12px; }
+.card { background: #fff; border-radius: 10px; padding: 18px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+label { display: block; font-size: 14px; margin-bottom: 12px; }
+input, select { width: 100%; padding: 9px; margin-top: 4px; border: 1px solid #c9d0dd; border-radius: 6px; font-size: 16px; background: #fff; }
+button, .btn { background: #1e3a8a; color: #fff; border: 0; border-radius: 6px; padding: 9px 16px; cursor: pointer; text-decoration: none; display: inline-block; font-size: 14px; }
+button:hover, .btn:hover { background: #3b5fc4; }
+button.danger { background: #b91c1c; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e5e9f0; white-space: nowrap; }
+td select { margin: 0; min-width: 110px; }
+.steps { display: flex; justify-content: space-between; margin: 20px 0; }
+.note { font-size: 13px; color: #5b6475; margin-top: 10px; }
